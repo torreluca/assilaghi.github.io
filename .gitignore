@@ -41,3 +41,8 @@ next-env.d.ts
 # local database and preview secrets
 .pglite/
 .local-admin-secret
+
+# runtime logs and caches
+*.log
+.cache/
+.turbo/
